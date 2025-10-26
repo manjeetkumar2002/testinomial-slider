@@ -1,0 +1,108 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+body{
+    background-color: #00aaff;
+}
+/* Overall wrapper styling */
+.wrapper {
+  position: relative;
+  width: 100%;
+  max-width: 700px;
+  margin: 50px auto;
+  background: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  padding: 40px 30px;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+/* Testimonial container styling */
+.testinomial-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Image styling */
+.testinomial-container img {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  object-fit: cover;
+  /* border: 4px solid #00aaff; */
+  margin-bottom: 20px;
+}
+
+/* Name and job */
+.testinomial-container h3 {
+  font-size: 1.4rem;
+  font-weight: 600;
+  margin-bottom: 5px;
+  color: #333;
+}
+
+.testinomial-container p.job {
+  font-size: 1rem;
+  color: #777;
+  margin-bottom: 15px;
+}
+
+/* Testimonial text */
+.testinomial-container p.testimonial {
+  font-size: 1.05rem;
+  line-height: 1.6;
+  color: #555;
+  font-style: italic;
+  margin:20px;
+}
+
+/* Navigation buttons */
+.btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: #00aaff;
+  color: #fff;
+  font-size: 1.5rem;
+  font-weight: 700;
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  transition: background 0.3s ease, transform 0.2s ease;
+
+}
+
+#prev {
+  left: 15px;
+}
+
+#next {
+  right: 15px;
+}
+
+.btn:hover {
+  background: #007acc;
+  transform: translateY(-50%) scale(1.1);
+}
+
+/* Responsive design */
+@media (max-width: 600px) {
+  .wrapper {
+    padding: 30px 20px;
+  }
+  .btn {
+    width: 38px;
+    height: 38px;
+    font-size: 1.2rem;
+  }
+}
